@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/media/icon.png" alt="Ampel app icon, a traffic light" width="128">
+</p>
+
 # Ampel
 
 **[appgineering.github.io/Ampel](https://appgineering.github.io/Ampel/)**
